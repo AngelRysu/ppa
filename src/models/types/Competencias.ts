@@ -1,6 +1,6 @@
 import { Model, DataTypes, Sequelize } from "sequelize";
 
-const COMPETENCIA_TABLE = 'Competencias';
+const COMPETENCIA_TABLE = 'ppa_Competencias';
 
 const CompetenciasSchema = {
   idCompetencia: {

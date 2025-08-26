@@ -1,6 +1,6 @@
 import { Model, DataTypes, Sequelize } from "sequelize";
 
-const RETICULA_TABLE = 'Reticulas';
+const RETICULA_TABLE = 'ppa_Reticulas';
 
 const ReticulasSchema = {
     idReticula: {

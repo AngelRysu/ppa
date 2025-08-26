@@ -1,6 +1,6 @@
 import { Model, DataTypes, Sequelize, ModelStatic } from "sequelize";
 
-const OFERTA_TABLE = 'Ofertas';
+const OFERTA_TABLE = 'ppa_Ofertas';
 
 const OfertasSchema = {
   idOferta: {

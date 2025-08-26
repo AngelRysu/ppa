@@ -1,6 +1,6 @@
 import { Model, DataTypes, Sequelize, ModelStatic } from "sequelize";
 
-const MODULO_TABLE = 'Modulos';
+const MODULO_TABLE = 'ppa_Modulos';
 
 const ModulosSchema = {
     idModulo: {

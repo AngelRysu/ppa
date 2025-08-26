@@ -1,6 +1,6 @@
 import { Model, DataTypes, Sequelize } from 'sequelize';
 
-const PROGRAMA_TABLE = 'Programas';
+const PROGRAMA_TABLE = 'ppa_Programas';
 
 const ProgramasSchema = {
     idPrograma: {
